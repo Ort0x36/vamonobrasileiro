@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vamo no Brasileiro | Brazilian coffee kiosk, 18 Talbot Street, Dublin 1</title>
+<meta name="description" content="A little Brazilian kiosk on Talbot Street, Dublin 1. Brazilian coffee, matcha latte, dulce de leche, guaraná and good vibes. Order ahead on WhatsApp and pick up your cup.">
+{{ROBOTS}}
+<link rel="canonical" href="{{SITE}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1D5A35">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="Vamo no Brasileiro">
+<meta property="og:title" content="Vamo no Brasileiro | Brazilian kiosk on Talbot Street">
+<meta property="og:description" content="Me, you and the coffee. Order ahead, put your name on the cup and pick it up at 18 Talbot Street, Dublin 1.">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og-image.jpg?v={{OG_VER}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Lobster&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CafeOrCoffeeShop",
+ "name": "Vamo no Brasileiro",
+ "description": "Brazilian coffee kiosk on Talbot Street, Dublin 1.",
+ "url": "{{SITE}}",
+ "image": "{{SITE}}og-image.jpg",
+ "telephone": "+353834350818",
+ "servesCuisine": "Brazilian",
+ "address": {"@type": "PostalAddress", "streetAddress": "Ground Floor, 18 Talbot Street", "postalCode": "D01 X0W0", "addressLocality": "Dublin", "addressRegion": "Dublin 1", "addressCountry": "IE"},
+ "geo": {"@type": "GeoCoordinates", "latitude": 53.3507729, "longitude": -6.2550547},
+ "sameAs": ["https://www.instagram.com/vamonobrasileiro/"]
+}
+</script>
+<style>
+:root{
+  --preto:#0B0D0B; --tinta:#1B1E19; --suave:#4A5046;
+  --verde:#1D5A35; --verde2:#123D24; --azulejo:#4C6E31; --folha:#2E8B3E; --menta:#6CC46F;
+  --amarelo:#EDC94A; --ouro:#D9A21E; --creme:#FCFAEF; --papel:#F4EDD6; --laranja:#E8792B;
+  --raio:22px; --sombra:0 18px 40px -18px rgba(11,13,11,.45);
+  --tit:"Bricolage Grotesque",system-ui,sans-serif; --txt:"Onest",system-ui,sans-serif; --mao:"Amatic SC",cursive; --script:"Lobster",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--txt);font-size:18px;line-height:1.6;word-spacing:.04em;color:var(--tinta);background:var(--creme);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--tit);line-height:1.08;letter-spacing:-.01em;color:var(--preto)}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:800}
+h3{font-size:1.3rem;font-weight:700}
+.kicker{align-self:flex-start;width:fit-content;display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:.92rem;color:var(--verde);background:#fff;border:2px solid var(--preto);border-radius:999px;padding:.3em .9em}
+.kicker i{width:.6em;height:.6em;border-radius:50%;background:var(--folha);box-shadow:0 0 0 3px rgba(46,139,62,.2)}
+.lead{font-size:1.14rem;color:var(--suave);max-width:36em}
+.mao{font-family:var(--mao);font-weight:700;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:52px;padding:.7em 1.4em;border-radius:999px;font-weight:700;font-size:1.02rem;text-decoration:none;border:2.5px solid var(--preto);transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:1.25em;height:1.25em}
+.btn-am{background:var(--amarelo);color:var(--preto);box-shadow:4px 4px 0 var(--preto)}
+.btn-am:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--preto)}
+.btn-vd{background:var(--verde);color:#fff;box-shadow:4px 4px 0 var(--preto)}
+.btn-vd:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--preto)}
+.btn-cl{background:#fff;color:var(--preto)}
+.btn-cl:hover{background:var(--papel)}
+.aviso{font-size:.86rem;color:var(--suave);margin-top:.6rem}
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+[data-rv].in{opacity:1;transform:none}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:40;background:rgba(252,250,239,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--preto)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.marca .logo{width:54px;height:54px;flex:none}
+.marca .logo svg{width:100%;height:100%}
+.marca .let{width:150px;flex:none}
+.marca .let svg{width:100%;height:auto;display:block}
+#menu{display:flex;align-items:center;gap:6px}
+#menu a{text-decoration:none;font-weight:600;font-size:.98rem;padding:.55em .8em;border-radius:999px}
+#menu a:hover{background:var(--papel)}
+#menu a.btn{padding:.55em 1.1em;min-height:46px;margin-left:6px}
+#panino{display:none;width:48px;height:48px;border:2.5px solid var(--preto);border-radius:14px;background:var(--amarelo);align-items:center;justify-content:center}
+#panino span{display:block;width:20px;height:2.5px;background:var(--preto);position:relative;transition:.3s}
+#panino span::before,#panino span::after{content:"";position:absolute;left:0;width:20px;height:2.5px;background:var(--preto);transition:.3s}
+#panino span::before{top:-7px}#panino span::after{top:7px}
+#panino[aria-expanded=true] span{background:transparent}
+#panino[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}
+#panino[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--verde);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.28;
+  background:
+   linear-gradient(90deg,rgba(0,0,0,.35) 2px,transparent 2px) 0 0/56px 56px,
+   linear-gradient(rgba(0,0,0,.35) 2px,transparent 2px) 0 0/56px 56px,
+   radial-gradient(circle at 30% 30%,#6f9a45 0,transparent 60%) 0 0/56px 56px,
+   var(--azulejo)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;z-index:-1;background:linear-gradient(transparent,rgba(18,61,36,.9))}
+.luzes{position:absolute;left:0;right:0;top:0;width:100%;height:90px;z-index:-1}
+.luzes circle{fill:#ffd96a;animation:pisca 2.4s infinite ease-in-out}
+.luzes circle:nth-child(3n){animation-delay:.8s}.luzes circle:nth-child(3n+1){animation-delay:1.6s}
+@keyframes pisca{0%,100%{opacity:1;filter:drop-shadow(0 0 6px #ffd96a)}50%{opacity:.35;filter:none}}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:96px 0 84px}
+.hero .wrap>*{min-width:0}
+.hero .kicker{color:var(--verde)}
+.hero h1{color:#fff;font-size:clamp(2.7rem,6.6vw,5.2rem);font-weight:800;margin:.35em 0 .3em}
+.hero h1 .sc{font-family:var(--script);font-weight:400;color:var(--amarelo);letter-spacing:0;-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--preto)}
+.hero .lead{color:#E8F0E2}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero .let-grande{width:min(330px,80%);margin-top:30px;opacity:.95}
+.palco{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.palco .disco{position:absolute;inset:6%;border-radius:50%;background:var(--creme);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.corredor{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.c-anel{transform-box:view-box;transform-origin:100px 100px;animation:gira 26s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.c-bob{animation:bob .5s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-4px)}}
+.c-pe,.c-pd,.c-be,.c-bd,.c-vp{transform-box:view-box}
+.c-pe{transform-origin:88px 160px;animation:perna .5s ease-in-out infinite alternate}
+.c-pd{transform-origin:114px 160px;animation:perna .5s ease-in-out infinite alternate-reverse}
+.c-be{transform-origin:70px 96px;animation:braco .5s ease-in-out infinite alternate-reverse}
+.c-bd{transform-origin:130px 94px;animation:aceno 1s ease-in-out infinite alternate}
+.c-vp{transform-origin:99px 40px;animation:vapor 1.6s ease-in-out infinite alternate}
+@keyframes perna{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+@keyframes braco{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}
+@keyframes aceno{from{transform:rotate(-8deg)}to{transform:rotate(18deg)}}
+@keyframes vapor{from{transform:rotate(-8deg) scaleY(.9)}to{transform:rotate(10deg) scaleY(1.1)}}
+.selo{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;color:var(--preto);border:2.5px solid var(--preto);border-radius:18px;box-shadow:4px 4px 0 var(--preto);padding:.5em .9em;font-weight:700;line-height:1.15;text-align:center;animation:flutua 4s ease-in-out infinite alternate}
+.selo b{font-family:var(--tit);font-size:1.7rem}
+.selo small{font-size:.8rem;font-weight:600;color:var(--suave)}
+.selo.s1{top:4%;left:-2%}
+.selo.s2{bottom:8%;right:-3%;background:var(--amarelo);animation-delay:-2s}
+.selo.s2 .mao{font-size:1.5rem}
+@keyframes flutua{to{transform:translateY(-10px) rotate(-2deg)}}
+.estrelas{color:var(--ouro);letter-spacing:2px;font-size:.95rem}
+
+/* ---------- faixa ---------- */
+.faixa{background:var(--amarelo);border-block:2.5px solid var(--preto);overflow:hidden;white-space:nowrap}
+.faixa div{display:inline-flex;gap:2.2rem;padding:.75rem 0;animation:corre 32s linear infinite;font-family:var(--tit);font-weight:800;font-size:1.25rem;color:var(--preto)}
+.faixa span::after{content:"";display:inline-block;width:.55em;height:.55em;margin-left:2.2rem;background:var(--verde);border-radius:50%;vertical-align:.12em}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+main{overflow-x:clip}
+section{padding:96px 0}
+.cab{display:flex;flex-direction:column;gap:14px;margin-bottom:44px;max-width:780px}
+
+/* ---------- isso ou aquilo (story) ---------- */
+#isso{background:var(--papel)}
+#isso .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#isso .wrap>*{min-width:0}
+.story{position:relative;width:min(380px,100%);aspect-ratio:9/15;margin-inline:auto;border-radius:30px;border:3px solid var(--preto);overflow:hidden;box-shadow:10px 10px 0 var(--verde);background:var(--verde2);color:#fff}
+.story .fundo{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.1);transition:opacity .5s}
+.story .fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,13,11,.55),rgba(11,13,11,.15) 40%,rgba(11,13,11,.75))}
+.story .barras{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:5px;z-index:2}
+.story .barras i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}
+.story .barras i::after{content:"";display:block;height:100%;width:0;background:#fff;transition:width .45s}
+.story .barras i.ok::after{width:100%}
+.story .perfil{position:absolute;top:26px;left:14px;display:flex;align-items:center;gap:8px;z-index:2;font-weight:600;font-size:.9rem}
+.story .perfil span:first-child{width:34px;height:34px;border-radius:50%;overflow:hidden;display:block;border:2px solid #fff;background:#fff}
+.story .perfil svg{width:100%;height:100%;display:block}
+.story .corpo{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:80px 22px 30px;z-index:2;text-align:center}
+.story .pergunta{font-family:var(--tit);font-weight:800;font-size:clamp(1.9rem,4vw,2.3rem);line-height:1.05;text-shadow:0 2px 12px rgba(0,0,0,.5);margin-bottom:26px}
+.enquete{width:100%;background:#fff;border-radius:18px;padding:8px;display:grid;gap:8px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.enquete button{min-height:56px;border-radius:12px;background:var(--papel);color:var(--preto);font-family:var(--tit);font-weight:800;font-size:1.2rem;text-transform:uppercase;letter-spacing:.02em;transition:background .2s,transform .15s}
+.enquete button:hover{background:var(--amarelo)}
+.enquete button:active{transform:scale(.97)}
+.story .nota{font-size:1rem;margin-top:16px;background:rgba(11,13,11,.65);padding:.5em .9em;border-radius:12px}
+.story .res-nome{font-family:var(--script);color:var(--amarelo);font-size:2.6rem;line-height:1.1;text-shadow:3px 3px 0 var(--preto);margin:.1em 0 .4em}
+.story .res-acoes{display:flex;flex-direction:column;gap:10px;width:100%}
+.story .res-acoes .btn{width:100%}
+.story .entra{animation:entra .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes entra{from{opacity:0;transform:translateY(18px) scale(.97)}}
+
+/* ---------- pedido ---------- */
+#pedido{position:relative;background:var(--creme)}
+.ped{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.ped>*{min-width:0}
+.passo{margin-bottom:30px}
+.passo>h3{display:flex;align-items:center;gap:.5em;margin-bottom:14px}
+.passo>h3 i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--verde);color:#fff;font-size:1rem}
+.cardapio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 16px;border:2px solid var(--preto);border-radius:18px;background:#fff;transition:background .2s,box-shadow .2s}
+.item.tem{background:#FFF6D6;box-shadow:3px 3px 0 var(--preto)}
+.item>div:first-child{min-width:0}
+.item b{display:block;font-weight:700;line-height:1.25}
+.item small{display:block;color:var(--suave);font-size:.84rem;line-height:1.3}
+.qtd{display:flex;align-items:center;gap:4px;flex:none}
+.qtd button{width:44px;height:44px;border-radius:50%;border:2px solid var(--preto);font-weight:800;font-size:1.2rem;background:var(--creme);display:grid;place-items:center}
+.qtd button:hover{background:var(--amarelo)}
+.qtd output{min-width:1.4em;text-align:center;font-weight:700}
+.campo{display:flex;flex-direction:column;gap:6px;max-width:420px}
+.campo input{min-height:52px;border:2px solid var(--preto);border-radius:14px;padding:.6em .9em;font:inherit;background:#fff;min-width:0;width:100%;-webkit-appearance:none;appearance:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;padding:.45em 1em;border:2px solid var(--preto);border-radius:999px;background:#fff;font-weight:600}
+.chip[aria-pressed=true]{background:var(--verde);color:#fff}
+.hora-livre{margin-top:10px;max-width:220px}
+.relogio{font-size:.92rem;color:var(--suave);margin-top:8px}
+.lang{display:inline-flex;border:2px solid var(--preto);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{min-height:44px;padding:.35em 1.1em;font-weight:700}
+.lang button[aria-pressed=true]{background:var(--preto);color:var(--amarelo)}
+.balcao{position:sticky;top:96px;background:var(--verde);border:3px solid var(--preto);border-radius:30px;padding:24px 22px 26px;color:#fff;box-shadow:8px 8px 0 var(--amarelo);overflow:hidden;isolation:isolate}
+.balcao::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;background:linear-gradient(90deg,rgba(0,0,0,.5) 2px,transparent 2px) 0 0/44px 44px,linear-gradient(rgba(0,0,0,.5) 2px,transparent 2px) 0 0/44px 44px}
+.balcao .copo{width:min(270px,80%);margin:0 auto;display:block;overflow:visible}
+.balcao .copo .c-anel{animation:none}
+.balcao .copo.corre{animation:fuga 1.4s cubic-bezier(.5,0,.5,1)}
+@keyframes fuga{40%{transform:translateX(130%) rotate(8deg)}41%{transform:translateX(-130%)}100%{transform:none}}
+.balcao .copo.corre .c-perna_e{animation:perna .18s infinite alternate;transform-box:view-box;transform-origin:88px 160px}
+.balcao .copo.corre .c-perna_d{animation:perna .18s infinite alternate-reverse;transform-box:view-box;transform-origin:114px 160px}
+.balcao .copo .c-braco_d{transform-box:view-box;transform-origin:130px 94px;animation:aceno 1s ease-in-out infinite alternate}
+.balcao .copo .c-vapor{transform-box:view-box;transform-origin:99px 40px;animation:vapor 1.6s ease-in-out infinite alternate}
+.nome-copo{font-family:var(--mao);font-weight:700;fill:#fff}
+.etiqueta{background:var(--creme);color:var(--tinta);border:2px solid var(--preto);border-radius:16px;padding:14px 16px;margin-top:14px;position:relative}
+.etiqueta::before{content:"";position:absolute;top:-9px;left:50%;width:16px;height:16px;border:2px solid var(--preto);border-radius:50%;background:var(--verde);transform:translateX(-50%)}
+.etiqueta h4{font-family:var(--mao);font-size:1.7rem;line-height:1;color:var(--verde);margin-bottom:6px}
+.etiqueta ul{list-style:none;font-size:.98rem}
+.etiqueta li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #cfc7ac;padding:3px 0}
+.etiqueta li.vazio{color:var(--suave);border:0}
+.etiqueta .quando{margin-top:8px;font-weight:600;color:var(--verde)}
+.balcao .btn{width:100%;margin-top:16px}
+.balcao .aviso{color:#D9E8D3}
+.erro{color:#FFD3B8;font-weight:600;margin-top:8px}
+.treme{animation:treme .4s}
+@keyframes treme{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ---------- parede ---------- */
+#parede{background:var(--verde2);color:#fff;overflow:hidden}
+#parede h2{color:#fff}
+#parede h2 .sc{font-family:var(--script);font-weight:400;color:var(--amarelo)}
+#parede .lead{color:#D5E3CF}
+.carro{position:relative}
+.trilho{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:10px 4px 26px;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.xic{flex:0 0 clamp(230px,26vw,290px);scroll-snap-align:start;text-align:center}
+.xic .foto{position:relative;aspect-ratio:3/4;clip-path:polygon(9% 10%,14% 4%,32% 0,68% 0,86% 4%,91% 10%,91% 14%,88% 14%,79% 100%,21% 100%,12% 14%,9% 14%);background:var(--verde)}
+.xic .foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.xic:hover .foto img{transform:scale(1.05)}
+.xic .foto::before{content:"";position:absolute;left:0;right:0;top:0;height:14%;z-index:1;background:repeating-linear-gradient(var(--preto) 0 7px,rgba(255,255,255,.85) 7px 9px)}
+.xic p{font-family:var(--mao);font-size:1.75rem;line-height:1.1;margin-top:12px;color:var(--amarelo)}
+.xic small{display:block;color:#B8CCB1;font-size:.86rem;margin-top:2px}
+.xic.voce .foto{background:var(--amarelo);display:grid;place-items:center}
+.xic.voce .foto span{font-family:var(--script);color:var(--preto);font-size:2.2rem;line-height:1.1;padding:0 18%;margin-top:14%}
+.xic.voce .btn{margin-top:12px}
+.setas{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.setas button{width:52px;height:52px;border-radius:50%;border:2.5px solid #fff;color:#fff;display:grid;place-items:center;transition:background .2s,opacity .2s}
+.setas button:hover:not(:disabled){background:var(--amarelo);color:var(--preto);border-color:var(--amarelo)}
+.setas button:disabled{opacity:.3;cursor:default}
+.setas svg{width:22px;height:22px}
+
+/* ---------- brasil 101 ---------- */
+#brasil .grade{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.carta{display:block;width:100%;perspective:900px;min-height:250px;text-align:left;padding:0}
+.carta .gira{display:block;position:relative;width:100%;height:100%;min-height:250px;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.carta.virada .gira{transform:rotateY(180deg)}
+.carta .lado{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2.5px solid var(--preto);border-radius:var(--raio);padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between}
+.carta .frente{background:#fff;box-shadow:5px 5px 0 var(--preto)}
+.carta:nth-child(2n) .frente{background:var(--amarelo)}
+.carta:nth-child(3) .frente{background:var(--menta)}
+.carta .frente{justify-content:center;gap:14px}
+.carta .frente b{font-family:var(--script);font-weight:400;font-size:2.1rem;line-height:1.1;color:var(--preto)}
+.carta .frente small{font-weight:600;color:var(--preto);opacity:.75;font-size:.86rem}
+.carta .verso{background:var(--verde);color:#fff;transform:rotateY(180deg)}
+.carta .verso p{font-size:1rem;line-height:1.5}
+.carta .verso small{color:var(--amarelo);font-weight:700;font-size:.86rem}
+
+/* ---------- talbot ---------- */
+#talbot{background:var(--papel)}
+.rua{background:#fff;border:2.5px solid var(--preto);border-radius:30px;padding:26px;box-shadow:8px 8px 0 var(--preto)}
+.rua svg{width:100%;height:auto;display:block}
+.so-cel{display:none}
+.rua .pinos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.pino{border:2px solid var(--preto);border-radius:18px;padding:16px 18px;min-width:0}
+.pino.k{background:#FFF6D6}
+.pino h3{margin-bottom:4px}
+.pino p{font-size:.98rem;color:var(--suave)}
+.marcador{animation:pula 1.6s ease-in-out infinite}
+.marcador.b{animation-delay:.4s}
+@keyframes pula{50%{transform:translateY(-6px)}}
+.rua .tram{animation:tram 9s linear infinite}
+@keyframes tram{from{transform:translateX(-60px)}to{transform:translateX(1060px)}}
+
+/* ---------- onde ---------- */
+#onde .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+#onde .wrap>*{min-width:0}
+.info{list-style:none;display:grid;gap:14px;margin:24px 0 28px}
+.info li{display:flex;gap:14px;align-items:flex-start}
+.info .ico{flex:none;width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center}
+.info .ico svg{width:20px;height:20px}
+.info b{display:block}
+.info a{font-weight:600}
+.acoes-onde{display:flex;flex-wrap:wrap;gap:12px}
+.nota-g{position:relative;aspect-ratio:1;max-width:420px;width:100%;margin-inline:auto;display:grid;place-items:center;text-align:center}
+.nota-g svg.an{position:absolute;inset:0;width:100%;height:100%;animation:gira 40s linear infinite}
+.nota-g b{display:block;font-family:var(--tit);font-weight:800;font-size:clamp(4.5rem,11vw,7rem);line-height:1;color:var(--preto)}
+.nota-g .estrelas{font-size:1.6rem}
+.nota-g p{font-weight:600;color:var(--suave)}
+
+/* ---------- rodape ---------- */
+.rodape{background:var(--preto);color:#D9DED5;padding:56px 0 40px;text-align:center}
+.rodape .let{width:220px;margin:0 auto 14px}
+.rodape p{font-size:.95rem}
+.rodape nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 20px;margin:14px 0}
+.rodape a{color:#fff}
+.credito{margin-top:18px;font-size:.86rem;opacity:.8}
+
+/* ---------- barra celular + toast ---------- */
+.barra-cel{display:none}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(140%);z-index:60;width:min(440px,calc(100% - 24px));background:var(--preto);color:#fff;border:2px solid var(--amarelo);border-radius:18px;padding:16px 50px 16px 18px;transition:transform .4s cubic-bezier(.2,.8,.2,1);font-size:.92rem;box-shadow:var(--sombra)}
+.toast.on{visibility:visible;transform:translateX(-50%) translateY(0)}
+.toast b{color:var(--amarelo)}
+.toast q{display:block;white-space:pre-line;margin-top:8px;padding:10px 12px;background:#1f231e;border-radius:10px;quotes:none;max-height:40vh;overflow:auto}
+.toast button{position:absolute;top:6px;right:8px;width:44px;height:44px;font-size:1.4rem;color:#fff}
+
+@media (max-width:1020px){
+  .hero .wrap{grid-template-columns:1fr;padding:70px 0 70px}
+  .palco{max-width:400px}
+  #isso .wrap,.ped,#onde .wrap{grid-template-columns:1fr}
+  .balcao{position:relative;top:0}
+  #brasil .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  #panino{display:flex}
+  #menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:4px;padding:14px 20px 22px;background:var(--creme);border-bottom:2.5px solid var(--preto);transform:translateY(-120%);visibility:hidden;transition:transform .35s,visibility .35s;z-index:39}
+  #menu.aperto{transform:none;visibility:visible}
+  #menu a{padding:.8em 1em;font-size:1.1rem;min-height:48px}
+  #menu a.btn{margin:8px 0 0}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  section{padding:72px 0}
+  .wrap{width:calc(100% - 32px)}
+  .marca .let{width:118px}
+  .marca .logo{width:46px;height:46px}
+  .cardapio{grid-template-columns:1fr}
+  #brasil .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .carta,.carta .gira{min-height:230px}
+  .rua{padding:16px}
+  .rua .pinos{grid-template-columns:1fr}
+  .so-cel{display:inline}
+  .selo.s1{left:0}.selo.s2{right:0}
+  .barra-cel{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(252,250,239,.97);border-top:2px solid var(--preto);transition:transform .3s}
+  .barra-cel .btn{min-height:50px;padding:.5em .6em;font-size:.98rem;box-shadow:none}
+  body.menu-aberto .barra-cel{transform:translateY(110%)}
+  .rodape{padding-bottom:110px}
+  .toast{bottom:84px}
+}
+@media (max-width:380px){
+  .marca .let{width:96px}
+  #brasil .grade{grid-template-columns:1fr}
+  .qtd button{width:44px;height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  [data-rv]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#top" aria-label="Vamo no Brasileiro, back to top">
+      <span class="logo">{{MARCA}}</span>
+      <span class="let">{{LETREIRO}}</span>
+    </a>
+    <button id="panino" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" aria-label="Main">
+      <a href="#isso">Coffee or guaraná?</a>
+      <a href="#parede">The wall</a>
+      <a href="#brasil">Brazil 101</a>
+      <a href="#onde">Find us</a>
+      <a class="btn btn-am" href="#pedido" data-track="menu_pedido">Order ahead</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h-hero">
+  <svg class="luzes" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 10 Q250 80 500 18 T1000 14" fill="none" stroke="#0B0D0B" stroke-width="2"/>
+    <circle cx="40" cy="22" r="5"/><circle cx="110" cy="38" r="5"/><circle cx="180" cy="49" r="5"/><circle cx="250" cy="52" r="5"/><circle cx="320" cy="47" r="5"/><circle cx="390" cy="36" r="5"/><circle cx="460" cy="23" r="5"/><circle cx="540" cy="16" r="5"/><circle cx="620" cy="22" r="5"/><circle cx="700" cy="30" r="5"/><circle cx="780" cy="31" r="5"/><circle cx="860" cy="24" r="5"/><circle cx="940" cy="16" r="5"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <span class="kicker" data-rv><i></i>Brazilian kiosk · 18 Talbot Street, Dublin 1</span>
+      <h1 id="h-hero" data-rv style="--d:.08s">Me, you and <span class="sc" style="white-space:nowrap">the coffee.</span></h1>
+      <p class="lead" data-rv style="--d:.16s">A little Brazilian kiosk on Talbot Street, open from early morning. Brazilian coffee, matcha latte, dulce de leche, a cold guaraná and good vibes. Tell us your name and when you're passing, and your cup is ready.</p>
+      <div class="acoes" data-rv style="--d:.24s">
+        <a class="btn btn-am" href="#pedido" data-track="hero_pedido">Order ahead</a>
+        <a class="btn btn-cl" href="#onde" data-track="hero_onde">{{PIN}}Find the kiosk</a>
+      </div>
+    </div>
+    <div class="palco" data-rv style="--d:.1s">
+      <div class="disco"></div>
+      {{COPO_HERO}}
+      <div class="selo s1"><b>4.8</b><span class="estrelas" aria-hidden="true">★★★★★</span><small>on Google</small></div>
+      <div class="selo s2"><span class="mao">Coffee · Food · Culture</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div>
+  <span>Espresso</span><span>Brazilian coffee</span><span>Matcha latte</span><span>Dulce de leche</span><span>Hot chocolate</span><span>Chai latte</span><span>Guaraná</span><span>Good people</span><span>Good vibes</span>
+  <span>Espresso</span><span>Brazilian coffee</span><span>Matcha latte</span><span>Dulce de leche</span><span>Hot chocolate</span><span>Chai latte</span><span>Guaraná</span><span>Good people</span><span>Good vibes</span>
+</div></div>
+
+<section id="isso" aria-labelledby="h-isso">
+  <div class="wrap">
+    <div>
+      <div class="cab">
+        <span class="kicker" data-rv><i></i>Straight from our stories</span>
+        <h2 id="h-isso" data-rv style="--d:.08s">Coffee or guaraná? Not sure what to get?</h2>
+        <p class="lead" data-rv style="--d:.14s">It's the question we ask on Instagram. Answer a couple of polls, the same way you would on our stories, and we'll tell you which cup is yours. Then pop it straight into your order.</p>
+      </div>
+    </div>
+    <div class="story" id="story" data-rv style="--d:.1s" aria-live="polite">
+      <div class="fundo" id="st-fundo"></div>
+      <div class="barras" id="st-barras" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="perfil"><span>{{MARCA}}</span><span>vamonobrasileiro</span></div>
+      <div class="corpo" id="st-corpo"></div>
+    </div>
+  </div>
+</section>
+
+<section id="pedido" aria-labelledby="h-pedido">
+  <div class="wrap">
+    <div class="cab">
+      <span class="kicker" data-rv><i></i>Order ahead</span>
+      <h2 id="h-pedido" data-rv style="--d:.08s">Your name on the cup, ready when you pass.</h2>
+      <p class="lead" data-rv style="--d:.14s">Pick your drinks, write your name and tell us when you'll be on Talbot Street. The order goes to our WhatsApp, in English or Portuguese, and the kiosk confirms it there.</p>
+    </div>
+    <div class="ped">
+      <div>
+        <div class="passo" data-rv>
+          <h3><i>1</i>What are you having?</h3>
+          <div class="cardapio" id="cardapio"></div>
+        </div>
+        <div class="passo" data-rv>
+          <h3><i>2</i>Name for the cup</h3>
+          <div class="campo">
+            <label for="nome" class="aviso" style="margin:0">Just your first name is perfect</label>
+            <input id="nome" type="text" maxlength="20" autocomplete="given-name" placeholder="e.g. Carol">
+          </div>
+        </div>
+        <div class="passo" data-rv>
+          <h3><i>3</i>When are you passing?</h3>
+          <div class="chips" id="horas">
+            <button type="button" class="chip" data-min="10" aria-pressed="true">In 10 min</button>
+            <button type="button" class="chip" data-min="20" aria-pressed="false">In 20 min</button>
+            <button type="button" class="chip" data-min="30" aria-pressed="false">In 30 min</button>
+            <button type="button" class="chip" data-min="x" aria-pressed="false">Pick a time</button>
+          </div>
+          <div class="campo hora-livre" id="hora-livre" hidden>
+            <label for="hora" class="aviso" style="margin:0">Time (Dublin)</label>
+            <input id="hora" type="time" value="08:00" step="300">
+          </div>
+          <p class="relogio" id="relogio"></p>
+          <p class="relogio" id="cedo" hidden>Heads up: the kiosk opens early in the morning. Check today's hours before you head over.</p>
+        </div>
+        <div class="passo" data-rv>
+          <h3><i>4</i>Message in</h3>
+          <div class="lang" role="group" aria-label="Message language">
+            <button type="button" data-l="en" aria-pressed="true">English</button>
+            <button type="button" data-l="pt" aria-pressed="false">Português</button>
+          </div>
+        </div>
+      </div>
+      <aside class="balcao" aria-label="Your cup" data-rv style="--d:.1s">
+        <svg class="copo" id="copo" viewBox="0 0 200 200" aria-hidden="true">
+          <g transform="translate(100 104) rotate(4) scale(.92) translate(-100 -104)">
+          {{COPO_PEDIDO_PARTES}}
+          <text class="nome-copo" x="100" y="90" text-anchor="middle" font-size="17">Me,</text>
+          <text class="nome-copo" id="cp-nome" x="100" y="120" text-anchor="middle" font-size="31">you</text>
+          <text class="nome-copo" x="100" y="144" text-anchor="middle" font-size="17">and the coffee</text>
+          <g id="cp-selo"><circle cx="64" cy="52" r="17" fill="#EDC94A" stroke="#0B0D0B" stroke-width="2.5"/><text id="cp-hora" x="64" y="56" text-anchor="middle" font-size="12" font-weight="700" font-family="Onest,sans-serif" fill="#0B0D0B">08:00</text></g>
+          </g>
+        </svg>
+        <div class="etiqueta">
+          <h4>Your order</h4>
+          <ul id="lista"><li class="vazio">Nothing yet. Add a drink on the left.</li></ul>
+          <p class="quando" id="quando"></p>
+        </div>
+        <button class="btn btn-am" id="enviar" type="button" data-track="pedido_wa">{{WA}}Send my order on WhatsApp</button>
+        <p class="erro" id="erro" hidden></p>
+        <p class="aviso">Preview: this button will open the kiosk's WhatsApp once it's live.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="parede" aria-labelledby="h-parede">
+  <div class="wrap">
+    <div class="cab">
+      <span class="kicker" data-rv><i></i>The wall</span>
+      <h2 id="h-parede" data-rv style="--d:.08s">Me, <span class="sc">you</span> and the coffee.</h2>
+      <p class="lead" data-rv style="--d:.14s">Our favourite thing on Instagram: a selfie with whoever stops by for a coffee. Here are a few of the people (and one little dog) who made the wall.</p>
+    </div>
+    <div class="carro" data-rv style="--d:.1s">
+      <div class="trilho" id="trilho">
+        <figure class="xic"><div class="foto"><img src="img/carol.jpg" width="900" height="781" alt="Selfie at the kiosk window with Carol holding her coffee" loading="lazy"></div><p>Me, Carol and the coffee</p><small>August 2026</small></figure>
+        <figure class="xic"><div class="foto"><img src="img/ketellyn.jpg" width="900" height="900" alt="Selfie with Ketellyn in front of the Vamo no Brasileiro mural" loading="lazy"></div><p>Me, Ketellyn and the coffee</p><small>August 2026</small></figure>
+        <figure class="xic"><div class="foto"><img src="img/bella.jpg" width="900" height="706" alt="Selfie holding Bella, a little chihuahua, at the kiosk" loading="lazy"></div><p>Me, Bella and the coffee</p><small>August 2026</small></figure>
+        <figure class="xic"><div class="foto"><img src="img/nickita.jpg" width="361" height="480" alt="Selfie with Nickita at the kiosk door on Talbot Street" loading="lazy"></div><p>Me, Nickita and the coffee</p><small>August 2026</small></figure>
+        <figure class="xic"><div class="foto"><img src="img/matcha.jpg" width="361" height="500" alt="Matcha latte with heart latte art" loading="lazy"></div><p>Beer or a matcha latte?</p><small>July 2026</small></figure>
+        <figure class="xic"><div class="foto"><img src="img/noodles.jpg" width="361" height="640" alt="Koka noodles cup under the coffee machine" loading="lazy"></div><p>Koka noodles at the kiosk</p><small>November 2026</small></figure>
+        <figure class="xic voce"><div class="foto"><span>Me, you and the coffee?</span></div><p>Next one could be you</p><a class="btn btn-am" href="#pedido" data-track="parede_pedido">Order ahead</a></figure>
+      </div>
+      <div class="setas">
+        <button type="button" id="prev" aria-label="Previous photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="next" aria-label="Next photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="brasil" aria-labelledby="h-brasil">
+  <div class="wrap">
+    <div class="cab">
+      <span class="kicker" data-rv><i></i>Brazil 101</span>
+      <h2 id="h-brasil" data-rv style="--d:.08s">New to Brazilian? Start here.</h2>
+      <p class="lead" data-rv style="--d:.14s">Five words you'll hear at the kiosk. Tap a card to flip it.</p>
+    </div>
+    <div class="grade">
+      <button type="button" class="carta" data-rv><span class="gira"><span class="lado frente"><b>Vamo no brasileiro</b><small>Tap to flip</small></span><span class="lado verso"><p>"Let's go to the Brazilian's." What you say to a friend when you fancy a coffee on Talbot Street.</p><small>Our name</small></span></span></button>
+      <button type="button" class="carta" data-rv style="--d:.06s"><span class="gira"><span class="lado frente"><b>Bom dia!</b><small>Tap to flip</small></span><span class="lado verso"><p>Good morning. You'll hear it a lot: the kiosk opens early.</p><small>Say it back</small></span></span></button>
+      <button type="button" class="carta" data-rv style="--d:.12s"><span class="gira"><span class="lado frente"><b>Guaraná</b><small>Tap to flip</small></span><span class="lado verso"><p>Brazil's favourite fizzy drink, made with guaraná, a fruit from the Amazon.</p><small>In the green can</small></span></span></button>
+      <button type="button" class="carta" data-rv style="--d:.18s"><span class="gira"><span class="lado frente"><b>Dulce de leche</b><small>Tap to flip</small></span><span class="lado verso"><p>Milk and sugar cooked slowly until it turns into caramel. In Brazil we call it doce de leite.</p><small>On the menu</small></span></span></button>
+      <button type="button" class="carta" data-rv style="--d:.24s"><span class="gira"><span class="lado frente"><b>Obrigado!</b><small>Tap to flip</small></span><span class="lado verso"><p>Thank you. Obrigada if you're a woman. Either way, you'll get a big smile.</p><small>Good people, good vibes</small></span></span></button>
+    </div>
+  </div>
+</section>
+
+<section id="talbot" aria-labelledby="h-talbot">
+  <div class="wrap">
+    <div class="cab">
+      <span class="kicker" data-rv><i></i>Talbot Street, Dublin 1</span>
+      <h2 id="h-talbot" data-rv style="--d:.08s">Two Brazilian spots, one street.</h2>
+      <p class="lead" data-rv style="--d:.14s">The kiosk is at number 18. A few steps down the same street, Recanto Brazil does breakfast, café and lunch, and that's where you'll find the Brazilian hot dog.</p>
+    </div>
+    <div class="rua" data-rv style="--d:.1s">
+      <svg id="mapa-rua" viewBox="0 0 1000 230" role="img" aria-label="Simple drawing of Talbot Street, from O'Connell Street to Connolly, with the kiosk at number 18 and Recanto Brazil at 79A">
+        <rect x="0" y="120" width="1000" height="56" rx="12" fill="#E6E0CB"/>
+        <path d="M20 148 H980" stroke="#fff" stroke-width="4" stroke-dasharray="22 18"/>
+        <g class="tram"><rect x="0" y="134" width="46" height="28" rx="8" fill="#1D5A35"/><rect x="6" y="139" width="14" height="10" rx="2" fill="#FCFAEF"/><rect x="25" y="139" width="14" height="10" rx="2" fill="#FCFAEF"/></g>
+        <text x="20" y="212" font-family="Onest,sans-serif" font-size="20" font-weight="600" fill="#4A5046">← O'Connell Street</text>
+        <text x="980" y="212" text-anchor="end" font-family="Onest,sans-serif" font-size="20" font-weight="600" fill="#4A5046">Connolly →</text>
+        <text x="500" y="212" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="24" font-weight="800" fill="#0B0D0B">TALBOT STREET</text>
+        <g class="marcador"><path d="M560 112 C560 80 520 76 520 48 a40 40 0 0 1 80 0 c0 28 -40 32 -40 64z" fill="#EDC94A" stroke="#0B0D0B" stroke-width="3"/><text x="560" y="58" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="24" font-weight="800" fill="#0B0D0B">18</text></g>
+        <g class="marcador b"><path d="M680 112 C680 80 640 76 640 48 a40 40 0 0 1 80 0 c0 28 -40 32 -40 64z" fill="#1D5A35" stroke="#0B0D0B" stroke-width="3"/><text x="680" y="58" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="22" font-weight="800" fill="#fff">79A</text></g>
+      </svg>
+      <div class="pinos">
+        <div class="pino k"><h3>Vamo no Brasileiro</h3><p>The kiosk. Ground Floor, 18 Talbot Street, D01 X0W0. Coffee to go, guaraná, good vibes.</p></div>
+        <div class="pino"><h3>Recanto Brazil</h3><p>79A Talbot Street, D01 W9W2. Breakfast, café and lunch, the Brazilian hot dog, also on Deliveroo.</p></div>
+      </div>
+      <p class="aviso"><span class="so-cel">From O'Connell Street towards Connolly. </span>Drawing not to scale.</p>
+    </div>
+  </div>
+</section>
+
+<section id="onde" aria-labelledby="h-onde">
+  <div class="wrap">
+    <div>
+      <span class="kicker" data-rv><i></i>Find us</span>
+      <h2 id="h-onde" data-rv style="--d:.08s;margin-top:14px">Come say bom dia.</h2>
+      <ul class="info" data-rv style="--d:.14s">
+        <li><span class="ico">{{PIN}}</span><span><b>Ground Floor, 18 Talbot Street</b>North City, Dublin 1, D01 X0W0</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Opens early</b>From 6am on Fridays, according to Google. <a href="https://www.google.com/maps/search/?api=1&amp;query=Vamo+no+Brasileiro+18+Talbot+St+Dublin" target="_blank" rel="noopener">Check today's hours on Google Maps</a></span></li>
+        <li><span class="ico">{{TEL}}</span><span><b>Call or WhatsApp</b><a href="tel:+353834350818">083 435 0818</a></span></li>
+        <li><span class="ico">{{IG}}</span><span><b>Instagram</b><a href="https://www.instagram.com/vamonobrasileiro/" target="_blank" rel="noopener">@vamonobrasileiro</a></span></li>
+      </ul>
+      <div class="acoes-onde" data-rv style="--d:.2s">
+        <a class="btn btn-vd" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vamo+no+Brasileiro+18+Talbot+St+Dublin" target="_blank" rel="noopener" data-track="rotas">{{PIN}}Directions</a>
+        <a class="btn btn-cl" href="#pedido" data-track="onde_pedido">Order ahead</a>
+      </div>
+    </div>
+    <a class="nota-g" href="https://www.google.com/maps/search/?api=1&amp;query=Vamo+no+Brasileiro+18+Talbot+St+Dublin" target="_blank" rel="noopener" data-rv style="--d:.1s;text-decoration:none" aria-label="Rated 4.8 on Google, see the reviews">
+      <svg class="an" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#EDC94A" stroke-linecap="round"><path stroke-width="12" d="M140 28 A82 82 0 1 0 176 132"/><path stroke-width="5" d="M30 70 A76 76 0 0 1 120 25"/><path stroke-width="2.4" d="M128 22 A84 84 0 0 1 184 96"/><path stroke-width="1.6" opacity=".8" d="M132 30 A76 76 0 0 1 177 90"/></g></svg>
+      <span><b>4.8</b><span class="estrelas" aria-hidden="true">★★★★★</span><p>on Google</p></span>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="let">{{LETREIRO_ESCURO}}</div>
+  <p>Brazilian kiosk · Ground Floor, 18 Talbot Street, Dublin 1, D01 X0W0</p>
+  <nav aria-label="Footer"><a href="#pedido">Order ahead</a><a href="https://www.instagram.com/vamonobrasileiro/" target="_blank" rel="noopener">Instagram</a><a href="tel:+353834350818">083 435 0818</a></nav>
+  <p class="credito">Website by <a href="https://instagram.com/sentiero.ai" target="_blank" rel="noopener">Sentiero AI</a></p>
+</footer>
+
+<div class="barra-cel">
+  <a class="btn btn-am" href="#pedido" data-track="cel_pedido">Order ahead</a>
+  <a class="btn btn-vd" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vamo+no+Brasileiro+18+Talbot+St+Dublin" target="_blank" rel="noopener" data-track="cel_rotas">{{PIN}}Directions</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><button type="button" id="toast-x" aria-label="Close">×</button><b>Preview</b>: on the live site this opens WhatsApp with:<q id="toast-q"></q></div>
+
+<script>
+(function(){"use strict";
+var WHATSAPP_NUMBER = ""; // ex.: "353834350818" (sem o 0 do começo). Vazio na prévia.
+window.dataLayer = window.dataLayer || [];
+function track(ev, extra){ var o = {event: ev}; for (var k in extra) o[k] = extra[k]; window.dataLayer.push(o); }
+function $(s, r){ return (r || document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function wa(texto){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(texto); }
+var toastT;
+function abrir(texto, ev){
+  track(ev || "whatsapp");
+  if (WHATSAPP_NUMBER){ window.open(wa(texto), "_blank", "noopener"); return; }
+  $("#toast-q").textContent = texto; $("#toast").classList.add("on");
+  clearTimeout(toastT); toastT = setTimeout(function(){ $("#toast").classList.remove("on"); }, 9000);
+}
+$("#toast-x").addEventListener("click", function(){ $("#toast").classList.remove("on"); });
+$$("[data-track]").forEach(function(a){ if (a.id !== "enviar") a.addEventListener("click", function(){ track(a.getAttribute("data-track")); }); });
+
+/* revelar ao rolar */
+var rv = $$("[data-rv]");
+if ("IntersectionObserver" in window){
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {rootMargin: "0px 0px -8% 0px"});
+  rv.forEach(function(e){ io.observe(e); });
+} else rv.forEach(function(e){ e.classList.add("in"); });
+
+/* menu sanduíche */
+var pan = $("#panino"), menu = $("#menu");
+function fecharMenu(){ menu.classList.remove("aperto"); pan.setAttribute("aria-expanded", "false"); document.body.classList.remove("menu-aberto"); }
+pan.addEventListener("click", function(){
+  var ab = !menu.classList.contains("aperto");
+  menu.classList.toggle("aperto", ab); pan.setAttribute("aria-expanded", String(ab)); document.body.classList.toggle("menu-aberto", ab);
+});
+$$("#menu a").forEach(function(a){ a.addEventListener("click", fecharMenu); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") fecharMenu(); });
+
+/* cardápio (itens vistos na lousa e nos posts do quiosque) */
+var MENU = [
+  {id: "espresso", en: "Espresso", pt: "Espresso", d: "Short and strong"},
+  {id: "brcoffee", en: "Brazilian coffee", pt: "Café brasileiro", d: "A Brazilian classic"},
+  {id: "matcha", en: "Matcha latte", pt: "Matcha latte", d: "Green tea latte"},
+  {id: "dulce", en: "Dulce de leche", pt: "Doce de leite", d: "Caramel-sweet"},
+  {id: "choc", en: "Hot chocolate", pt: "Chocolate quente", d: "Warm and chocolatey"},
+  {id: "chai", en: "Chai latte", pt: "Chai latte", d: "Spiced tea latte"},
+  {id: "guarana", en: "Guaraná (can)", pt: "Guaraná (lata)", d: "Brazilian soda, in the can"},
+  {id: "koka", en: "Koka noodles", pt: "Koka noodles", d: "Instant noodles, made at the kiosk"}
+];
+var qtd = {}; MENU.forEach(function(m){ qtd[m.id] = 0; });
+var lang = "en";
+var card = $("#cardapio");
+MENU.forEach(function(m){
+  var el = document.createElement("div"); el.className = "item"; el.id = "it-" + m.id;
+  el.innerHTML = '<div><b>' + m.en + '</b><small>' + m.d + '</small></div><div class="qtd"><button type="button" aria-label="Remove one ' + m.en + '">−</button><output aria-live="polite">0</output><button type="button" aria-label="Add one ' + m.en + '">+</button></div>';
+  var bs = el.querySelectorAll("button");
+  bs[0].addEventListener("click", function(){ mudar(m.id, -1); });
+  bs[1].addEventListener("click", function(){ mudar(m.id, 1); });
+  card.appendChild(el);
+});
+function mudar(id, d){ qtd[id] = Math.max(0, Math.min(9, qtd[id] + d)); if (d > 0) track("item_add", {item: id}); atualizar(); }
+
+/* hora em Dublin */
+function agoraDublin(){
+  var p = new Intl.DateTimeFormat("en-GB", {timeZone: "Europe/Dublin", hour: "2-digit", minute: "2-digit", hour12: false}).formatToParts(new Date());
+  var h = 0, mi = 0; p.forEach(function(x){ if (x.type === "hour") h = +x.value % 24; if (x.type === "minute") mi = +x.value; });
+  return h * 60 + mi;
+}
+function fmt(min){ min = ((min % 1440) + 1440) % 1440; var h = Math.floor(min / 60), m = min % 60; return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m; }
+var modo = "10";
+$$("#horas .chip").forEach(function(c){
+  c.addEventListener("click", function(){
+    modo = c.getAttribute("data-min");
+    $$("#horas .chip").forEach(function(o){ o.setAttribute("aria-pressed", String(o === c)); });
+    $("#hora-livre").hidden = modo !== "x";
+    atualizar();
+  });
+});
+$("#hora").addEventListener("input", atualizar);
+function horaPedido(){
+  if (modo === "x"){ var v = $("#hora").value || "08:00"; return {hora: v, em: null}; }
+  var m = +modo, a = agoraDublin(); return {hora: fmt(a + m), em: m};
+}
+$$(".lang button").forEach(function(b){
+  b.addEventListener("click", function(){ lang = b.getAttribute("data-l"); $$(".lang button").forEach(function(o){ o.setAttribute("aria-pressed", String(o === b)); }); });
+});
+$("#nome").addEventListener("input", atualizar);
+
+function nomeLimpo(){ return $("#nome").value.replace(/\s+/g, " ").trim(); }
+function atualizar(){
+  var lista = $("#lista"), n = 0, html = "";
+  MENU.forEach(function(m){
+    var q = qtd[m.id]; $("#it-" + m.id + " output").textContent = q; $("#it-" + m.id).classList.toggle("tem", q > 0);
+    if (q){ n += q; html += "<li><span>" + m.en + "</span><span>× " + q + "</span></li>"; }
+  });
+  lista.innerHTML = n ? html : '<li class="vazio">Nothing yet. Add a drink on the left.</li>';
+  var nm = nomeLimpo(), t = $("#cp-nome");
+  t.textContent = nm || "you";
+  if (t.getComputedTextLength && t.getComputedTextLength() > 52){ t.setAttribute("textLength", "52"); t.setAttribute("lengthAdjust", "spacingAndGlyphs"); } else t.removeAttribute("textLength");
+  var h = horaPedido();
+  $("#cp-hora").textContent = h.hora;
+  $("#quando").textContent = "Pick up around " + h.hora + (h.em ? " (in " + h.em + " min)" : "") + " at 18 Talbot Street";
+  $("#relogio").textContent = "It's " + fmt(agoraDublin()) + " in Dublin now.";
+  var hh = +h.hora.slice(0, 2); $("#cedo").hidden = !(hh < 6 || hh >= 18);
+  if (n) $("#erro").hidden = true;
+}
+setInterval(atualizar, 30000);
+
+$("#enviar").addEventListener("click", function(){
+  var itens = MENU.filter(function(m){ return qtd[m.id] > 0; });
+  if (!itens.length){
+    var e = $("#erro"); e.textContent = lang === "pt" ? "Escolha pelo menos uma bebida." : "Add at least one drink first."; e.hidden = false;
+    var c = $("#cardapio"); c.classList.remove("treme"); void c.offsetWidth; c.classList.add("treme");
+    c.scrollIntoView({behavior: "smooth", block: "center"}); return;
+  }
+  var nm = nomeLimpo() || (lang === "pt" ? "(sem nome)" : "(no name)"), h = horaPedido(), L = [];
+  if (lang === "pt"){
+    L.push("Oi, Vamo no Brasileiro! Pedido pelo site.");
+    L.push("Nome no copo: " + nm);
+    itens.forEach(function(m){ L.push("- " + qtd[m.id] + "x " + m.pt); });
+    L.push("Passo aí por volta das " + h.hora + (h.em ? " (daqui a " + h.em + " min)" : "") + ".");
+    L.push("Obrigado!");
+  } else {
+    L.push("Hi Vamo no Brasileiro! Order from the website.");
+    L.push("Name for the cup: " + nm);
+    itens.forEach(function(m){ L.push("- " + qtd[m.id] + "x " + m.en); });
+    L.push("I'll pass by around " + h.hora + (h.em ? " (in " + h.em + " min)" : "") + ".");
+    L.push("Thanks!");
+  }
+  var cp = $("#copo"); cp.classList.remove("corre"); void cp.getBoundingClientRect(); cp.classList.add("corre");
+  track("pedido_wa", {itens: itens.length, idioma: lang});
+  abrir(L.join("\n"), "pedido_enviado");
+});
+atualizar();
+
+/* story: isso ou aquilo */
+var R = {
+  q1: {q: "Coffee or guaraná?", bg: "img/nickita.jpg", a: [["Coffee", "q2"], ["Guaraná", "r:guarana"]]},
+  q2: {q: "Beer or a matcha latte?", bg: "img/matcha.jpg", a: [["Beer", "beer"], ["Matcha latte", "r:matcha"]]},
+  q3: {q: "Strong or sweet?", bg: "img/ketellyn.jpg", a: [["Strong", "q4"], ["Sweet", "q5"]]},
+  q4: {q: "A quick espresso or a proper cup?", bg: "img/carol.jpg", a: [["Espresso", "r:espresso"], ["A proper cup", "r:brcoffee"]]},
+  q5: {q: "Dulce de leche or hot chocolate?", bg: "img/bella.jpg", a: [["Dulce de leche", "r:dulce"], ["Hot chocolate", "r:choc"]]}
+};
+var passo = 0, corpo = $("#st-corpo"), fundo = $("#st-fundo");
+function barras(n){ $$("#st-barras i").forEach(function(b, i){ b.classList.toggle("ok", i < n); }); }
+function pergunta(id, nota){
+  var r = R[id]; fundo.style.backgroundImage = "url(" + r.bg + ")";
+  corpo.innerHTML = (nota ? '<p class="nota">' + nota + "</p><br>" : "") + '<p class="pergunta">' + r.q + '</p><div class="enquete"></div>';
+  corpo.classList.remove("entra"); void corpo.offsetWidth; corpo.classList.add("entra");
+  var enq = corpo.querySelector(".enquete");
+  r.a.forEach(function(op){
+    var b = document.createElement("button"); b.type = "button"; b.textContent = op[0];
+    b.addEventListener("click", function(){ track("story_voto", {pergunta: id, voto: op[0]}); passo++; barras(passo); seguir(op[1]); });
+    enq.appendChild(b);
+  });
+}
+function seguir(dest){
+  if (dest === "beer") return pergunta("q3", "Nice try. It's a coffee kiosk, so let's find your coffee.");
+  if (dest.indexOf("r:") === 0) return resultado(dest.slice(2));
+  pergunta(dest);
+}
+function resultado(id){
+  var m = MENU.filter(function(x){ return x.id === id; })[0];
+  barras(4);
+  corpo.innerHTML = '<p class="pergunta" style="margin-bottom:0;font-size:1.5rem">Your cup is</p><p class="res-nome">' + m.en + '</p><div class="res-acoes"><button type="button" class="btn btn-am" id="st-add">Add it to my order</button><button type="button" class="btn btn-cl" id="st-de-novo">Ask me again</button></div>';
+  corpo.classList.remove("entra"); void corpo.offsetWidth; corpo.classList.add("entra");
+  $("#st-add").addEventListener("click", function(){ mudar(id, 1); track("story_add", {item: id}); $("#pedido").scrollIntoView({behavior: "smooth"}); });
+  $("#st-de-novo").addEventListener("click", function(){ passo = 0; barras(0); pergunta("q1"); });
+}
+pergunta("q1");
+
+/* parede: carrossel com setas */
+var tr = $("#trilho"), pv = $("#prev"), nx = $("#next");
+function setas(){ pv.disabled = tr.scrollLeft < 8; nx.disabled = tr.scrollLeft + tr.clientWidth > tr.scrollWidth - 8; }
+function passoTr(){ var c = tr.querySelector(".xic"); return c ? c.getBoundingClientRect().width + 22 : 300; }
+pv.addEventListener("click", function(){ tr.scrollBy({left: -passoTr(), behavior: "smooth"}); });
+nx.addEventListener("click", function(){ tr.scrollBy({left: passoTr(), behavior: "smooth"}); track("parede_seta"); });
+tr.addEventListener("scroll", setas, {passive: true}); window.addEventListener("resize", setas); setas();
+
+/* mapa da rua: no celular mostra só o trecho dos dois endereços */
+var mr = $("#mapa-rua");
+function mapa(){ mr.setAttribute("viewBox", innerWidth < 640 ? "380 0 400 230" : "0 0 1000 230"); }
+window.addEventListener("resize", mapa); mapa();
+
+/* brasil 101: virar cartas */
+$$(".carta").forEach(function(c){ c.addEventListener("click", function(){ c.classList.toggle("virada"); track("carta_virar"); }); });
+})();
+</script>
+</body>
+</html>
